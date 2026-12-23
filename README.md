@@ -7,6 +7,7 @@ My daily journey of learning Data Structures and Algorithms through LeetCode, im
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/anushkaa2351/leetcode-journey/tree/master/0021-merge-two-sorted-lists) |
+| [0023-merge-k-sorted-lists](https://github.com/anushkaa2351/leetcode-journey/tree/master/0023-merge-k-sorted-lists) |
 ## Recursion
 |  |
 | ------- |
@@ -27,4 +28,20 @@ My daily journey of learning Data Structures and Algorithms through LeetCode, im
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/anushkaa2351/leetcode-journey/tree/master/0022-generate-parentheses) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/anushkaa2351/leetcode-journey/tree/master/0023-merge-k-sorted-lists) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/anushkaa2351/leetcode-journey/tree/master/0023-merge-k-sorted-lists) |
+## Merge Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/anushkaa2351/leetcode-journey/tree/master/0023-merge-k-sorted-lists) |
+## Tournament Sort
+|  |
+| ------- |
+| [0023-merge-k-sorted-lists](https://github.com/anushkaa2351/leetcode-journey/tree/master/0023-merge-k-sorted-lists) |
 <!---LeetCode Topics End-->
